@@ -304,6 +304,18 @@ table img{
 
 }
 
+.section-panier{
+    width: 100%;
+    border-radius: 5px;
+    border: 2px solid black;
+    margin: 0 auto;
+    padding: 20px;
+    overflow: hidden;
+    overflow-x: auto;
+    position: relative;
+
+}
+
 
 .table2 {
    background-color:blanchedalmond ;

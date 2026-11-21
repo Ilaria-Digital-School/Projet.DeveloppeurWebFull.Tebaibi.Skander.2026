@@ -1,3 +1,4 @@
+import { getCours } from "./service.js/coursService.js";
 
 
 
@@ -19,7 +20,48 @@ if (btnScroll) {
 
 
 
+async function affichageCours() {
+    const cour = document.querySelector("#cours");
+
+    if (!cour) return;
+
+
+
+    const listeCours = await getCours();
 
 
 
 
+    listeCours.forEach((cours) => {
+
+        const allCours = document.createElement("article")
+
+
+        allCours.classList.add("cours")
+
+        allCours.innerHTML = `
+             
+                    <h3>${cours.nom}</h3>
+                    <img src="${cours.img}" alt="${cours.nom}">
+                    <h4>${cours.prix}</h4>
+                    <button type="button" class = "btnBreakCours">reservation</button>
+             
+
+
+        `;
+
+        cour.appendChild(allCours);
+
+
+
+
+
+
+
+    });
+
+
+
+}
+
+affichageCours()

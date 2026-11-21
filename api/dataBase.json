@@ -13,5 +13,26 @@
       "id": "lF7nqn_NzQQ"
     }
   ],
+  "cours" : [
+    {
+        "nom": "cours de breakdanse",
+        "img":"ASSETS/IMAG/bboy imag 1.webp",
+        "prix": "40$",
+        "id": "lF7nqn_NzAA"
+        
+    },
+
+    {
+        "nom": "cours de Powermoves",
+        "img":"ASSETS/IMAG/POWERMOVE.webp",
+        "prix": "50$",
+        "id": "lFAZZZZTTT"
+
+
+    }
+
+
+  ],
   "$schema": "./node_modules/json-server/schema.json"
 }
+

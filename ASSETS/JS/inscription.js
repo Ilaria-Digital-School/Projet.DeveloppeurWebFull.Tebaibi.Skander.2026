@@ -114,7 +114,7 @@ function connexionUtilisateurs(){
     for (let i = 0; i < utilisateurConnect.length; i++) {
         if (utilisateurConnect[i].email === email && utilisateurConnect[i].mdp === mdp) {
             window.location.href = "../index.html"
-            return;
+            return alert("mot de passe correct");
             
         }
         
