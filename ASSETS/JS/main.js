@@ -65,3 +65,36 @@ async function affichageCours() {
 }
 
 affichageCours()
+
+
+
+
+
+
+const btnPage = document.querySelectorAll(".btnIncrit");
+
+
+if (btnPage) {
+    btnPage.forEach((btn)=>{
+        btn.addEventListener("click", function(){
+            window.location.href="../PAGE/inscription.html";
+
+
+            
+
+
+          
+
+        })
+    })
+        
+    } ;
+
+
+
+
+
+
+
+  
+
