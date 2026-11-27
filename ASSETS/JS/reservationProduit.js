@@ -14,20 +14,21 @@ class Reservation {
 
 function ajouteCours(event) {
 
-    const recuperaisCours = document.querySelectorAll(".coursAffiche");
-     console.log(recuperaisCours);
-     if (!recuperaisCours)return ;  
+    const recuperaisCours = document.querySelectorAll(".cours");
+     console.log(recuperaisCours)
+
+    //  if (!recuperaisCours)return ;  
         
      
 
-     recuperaisCours.addEventListener("submit", function(){
+    //  recuperaisCours.addEventListener("submit", function(){
 
-      event.preventDefault();
+    //   event.preventDefault();
 
 
-      let nom = "";
-      let img = "";
-      let prix = "";
+    //   let nom = document.querySelector("");
+    //   let img = "";
+    //   let prix = "";
 
 
 
@@ -43,7 +44,7 @@ function ajouteCours(event) {
 
 
 
-    })
+//     })
     
 }
 

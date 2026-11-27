@@ -34,18 +34,48 @@ const API_URL = "http://localhost:3001/utilisateurs";
 
 export async function ajouterInscriptionAPI(utilisateurs) {
 
-    const reponse = await axios.post(API_URL,utilisateurs);
-    return reponse.data ;
-    
+
+    try {
+        const reponse = await axios.post(API_URL, utilisateurs);
+        return reponse.data;
+
+
+    } catch (error) {
+
+        console.log("ERREUR",Erreur);
+
+        throw error;
+        
+        
+
+    }
+
+
 }
 
+export async function getConnexion(inscrit) {
 
 
+    try {
+
+         const reponse = await axios.get(API_URL, inscrit );
+
+         return reponse.data;
+        
+    } catch (error) {
+        console.log("erreur de connexion");
+
+        return []
+        
+        
+        
+    }
 
 
+    
+   
 
-
-
-
+    
+}
 
 

@@ -79,8 +79,14 @@ if (btnPage) {
         btn.addEventListener("click", function(){
             window.location.href="../PAGE/inscription.html";
 
+          
+           const btnlocalStorage = new localStorage.setItem("userBoutton", JSON.stringify(btn.innerHTML=` 
+             <button type="button" class = "btnBreakCours">reservation</button>`));
 
+            console.log(btnlocalStorage);
             
+
+
 
 
           
