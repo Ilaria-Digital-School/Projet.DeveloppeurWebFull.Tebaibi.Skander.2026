@@ -1,5 +1,5 @@
 
-# MyShop
+# ECOLE DE DANSE 
 
 ## Description
 Ecole de danse en ligne sert a proposer des prestation de service

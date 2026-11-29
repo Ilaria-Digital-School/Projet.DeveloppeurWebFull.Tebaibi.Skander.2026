@@ -42,9 +42,8 @@ export async function ajouterInscriptionAPI(utilisateurs) {
 
     } catch (error) {
 
-        console.log("ERREUR",Erreur);
-
-        throw error;
+        throw new Error("ERREUR");
+        
         
         
 
@@ -63,17 +62,15 @@ export async function getConnexion(inscrit) {
          return reponse.data;
         
     } catch (error) {
-        console.log("erreur de connexion");
+        throw new Error("erreur de connexion");
 
-        return []
+        
         
         
         
     }
 
 
-    
-   
 
     
 }

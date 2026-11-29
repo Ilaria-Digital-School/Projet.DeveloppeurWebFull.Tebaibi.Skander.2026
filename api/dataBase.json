@@ -26,12 +26,15 @@
       "prix": "50$",
       "id": "lFAZZZZTTT"
     },
-   {
+    {
       "nom": "Cours de Tricking",
       "img": "ASSETS/IMAG/tricking2.webp",
       "prix": "50$",
       "id": "lF6nhgg_jtr"
     }
   ],
+  "contact": [],
+
+
   "$schema": "./node_modules/json-server/schema.json"
 }

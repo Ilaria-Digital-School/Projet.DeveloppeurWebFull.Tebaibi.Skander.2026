@@ -42,9 +42,9 @@ export async function getCours() {
 
 
     } catch (error) {
-       console.log("Impossible d'ajouter ce cours", erreur);
+       console.log("Impossible d'ajouter ce cours", error);
 
-        return []
+        
 
 
     }

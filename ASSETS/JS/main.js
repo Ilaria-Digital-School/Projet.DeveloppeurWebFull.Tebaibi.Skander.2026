@@ -21,25 +21,24 @@ if (btnScroll) {
 
 
 async function affichageCours() {
-    const cour = document.querySelector("#cours");
+    const cour = document.getElementById("cours");
 
     if (!cour) return;
 
+    try {
+        const listeCours = await getCours();
 
 
-    const listeCours = await getCours();
 
 
+        listeCours.forEach((cours) => {
+
+            const allCours = document.createElement("article")
 
 
-    listeCours.forEach((cours) => {
+            allCours.classList.add("cours")
 
-        const allCours = document.createElement("article")
-
-
-        allCours.classList.add("cours")
-
-        allCours.innerHTML = `
+            allCours.innerHTML = `
              
                     <h3>${cours.nom}</h3>
                     <img src="${cours.img}" alt="${cours.nom}">
@@ -50,22 +49,21 @@ async function affichageCours() {
 
         `;
 
-        cour.appendChild(allCours);
+            cour.appendChild(allCours);
+        });
 
 
+    } catch (error) {
+        console.log("ERROR",error);
+        
 
-
-
-
-
-    });
-
+    }
 
 
 }
 
-affichageCours()
 
+affichageCours()
 
 
 
