@@ -14,9 +14,11 @@ class Contactes {
     }
 }
 
-async function setContact() {
+function setContact() {
 
     const formContact = document.getElementById("contact");
+
+    
     if (!formContact) return 
 
 
@@ -35,6 +37,12 @@ async function setContact() {
 
     let contact = new Contactes(prenom,nom,tel,email,demande,message);
 
+   
+    
+
+    
+    
+
 
 
    
@@ -43,13 +51,16 @@ async function setContact() {
     contacts.push(contact);
 
     localStorage.setItem("contact", JSON.stringify(contacts));
-    formContact.reset();
+    
 
 
 
     try {
 
         const ajoutContact = await setContactAPI(contact);
+
+        console.log(ajoutContact);
+        
 
         formContact.reset();
         alert("Votre demande sera traiter dans les meilleur delais")
