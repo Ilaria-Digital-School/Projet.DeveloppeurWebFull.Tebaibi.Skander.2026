@@ -33,8 +33,23 @@
       "id": "lF6nhgg_jtr"
     }
   ],
-  "contact": [],
-
-
+  "contact": [
+    {
+      "prenom": "Skander",
+      "nom": "Tebaibi",
+      "tel": "0788296354",
+      "email": "skander.tebaibi@gmail.com",
+      "demande": "demande concernant les cours",
+      "message": "eeeee",
+      "id": "ZPjDGUpm34Y"
+    }
+  ],
+  "panier": [
+    {
+      "coursid": "lF7nqn_NzAA",
+      "quantite": 1,
+      "id": "zVIX-OlfjyA"
+    }
+  ],
   "$schema": "./node_modules/json-server/schema.json"
 }

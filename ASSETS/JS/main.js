@@ -1,4 +1,6 @@
+
 import { getCours } from "./service.js/coursService.js";
+import { setPanierService } from "./service.js/panierService.js";
 
 
 
@@ -43,13 +45,53 @@ async function affichageCours() {
                     <h3>${cours.nom}</h3>
                     <img src="${cours.img}" alt="${cours.nom}">
                     <h4>${cours.prix}</h4>
-                    <button type="button" class = "btnBreakCours">reservation</button>
+                    <button type="button" class = "btnBreakCours">reservation au panier</button>
              
 
 
         `;
 
+
+
+            const btn = allCours.querySelector("button")
+
+            console.log(btn);
+            
+
+            btn.addEventListener("click", async function (event) {
+
+                try {
+
+                    await setPanierService(cours.id)
+
+                    event.preventDefault()
+
+                    alert("reservation du cours fait ")
+
+
+
+                } catch (error) {
+
+                    alert("ERROR lors de la reservation");
+                    
+
+
+
+                }
+
+
+            
+           });
+
+
+
+
+
             cour.appendChild(allCours);
+
+
+
+
         });
 
 
@@ -76,18 +118,6 @@ if (btnPage) {
     btnPage.forEach((btn)=>{
         btn.addEventListener("click", function(){
             window.location.href="../PAGE/inscription.html";
-
-          
-           const btnlocalStorage = new localStorage.setItem("userBoutton", JSON.stringify(btn.innerHTML=` 
-             <button type="button" class = "btnBreakCours">reservation</button>`));
-
-            console.log(btnlocalStorage);
-            
-
-
-
-
-          
 
         })
     })

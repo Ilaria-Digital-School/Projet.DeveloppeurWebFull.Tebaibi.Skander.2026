@@ -28,6 +28,22 @@ main{
 
 }
 
+p{
+    font-size: 20px;
+    text-align: justify;
+    margin: 20px 20px;
+    text-align: center;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: black;
+   
+
+}
+
+
+
+
+
+
 
 .banner{
     height: 600px;
@@ -79,10 +95,11 @@ main{
 
 form{
     width: 100%;
-    text-align: center;
+    text-align: left;
     margin: auto 0%;
     display: flex;
     flex-direction: column;
+    
 
 }
 
@@ -124,10 +141,6 @@ header ul{
     align-items: center;
     justify-content: center;
     margin: 0% auto;
-    
-    
-
-
 
 }
 header a , footer a{
@@ -159,7 +172,7 @@ h2{
 
 
 .content-flexbox {
-    background-color: #ececec;
+    /* background-color: #ececec; */
     width: 100%;
     padding: 20px;
     text-align: center;
@@ -268,7 +281,11 @@ button:active{
 
 
 
+   
+
+
 .content_footer i{
+
     margin: 20px 20px;
     padding: 20px 20px;
     margin: 0% auto;
@@ -284,6 +301,7 @@ button:active{
 }
 
 .content-table{
+    /* background-color: #ececec; */
     width: 100%;
     border-radius: 5px;
     border: 2px solid black;
@@ -409,14 +427,21 @@ th{
 
 
 footer i{
+    display:flex;
+    margin:0% auto;
     width: 50px;
 }
 
 
+
 footer{
+    border: 1px solid black;
+    background-color: antiquewhite;
     padding: 10px;
-    margin: 10px;
+    margin: 1px;
 }
+   
+
 
 .new_dis{
     position:absolute;
@@ -443,7 +468,8 @@ footer{
 
 }
 
-#inscription2{
+#inscription2 fieldset{
+    text-align: center;
     width: 100%;
     margin: 0% auto;
 }

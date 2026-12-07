@@ -46,11 +46,11 @@ function setContact() {
 
 
    
-    const contacts = JSON.parse(localStorage.getItem("contact")) || [] ;
+    // const contacts = JSON.parse(localStorage.getItem("contact")) || [] ;
 
-    contacts.push(contact);
+    // contacts.push(contact);
 
-    localStorage.setItem("contact", JSON.stringify(contacts));
+    // localStorage.setItem("contact", JSON.stringify(contacts));
     
 
 

@@ -1,3 +1,4 @@
+
 const API_URL = "http://localhost:3001/panier"
 
 
@@ -27,11 +28,32 @@ const API_URL = "http://localhost:3001/panier"
 
 
 
-export async function getPanierService(panierId) {
-    return await axios.post(API_URL,{
+export async function setPanierService(coursId){
 
-    })
-    
+
+    try {
+        const reponse = await axios.post(API_URL,{
+
+            coursid: coursId ,
+            quantite:1,
+
+        })
+
+        await reponse.data;
+
+
+    } catch (error) {
+
+        throw new Error("ERROR 404");
+        
+        
+    }
+
 }
+
+
+ 
+  
+
 
 
