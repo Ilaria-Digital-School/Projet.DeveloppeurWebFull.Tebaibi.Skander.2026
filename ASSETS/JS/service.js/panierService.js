@@ -51,6 +51,30 @@ export async function setPanierService(coursId){
 
 }
 
+export async function getPanier() {
+
+
+    try {
+
+        const reponse = await axios.get(API_URL,);
+
+        return reponse.data;
+        
+    } catch (error) {
+
+        throw new Error("ERROR");
+        
+        
+    }
+    
+}
+
+
+export async function getCoursByID(id) {
+
+    const reponse = await axios.get(`http://localhost:3001/cours/${id}`)
+    return reponse.data ;
+}
 
  
   

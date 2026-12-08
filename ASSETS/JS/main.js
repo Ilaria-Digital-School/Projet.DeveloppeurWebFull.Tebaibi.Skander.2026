@@ -1,6 +1,7 @@
 
 import { getCours } from "./service.js/coursService.js";
-import { setPanierService } from "./service.js/panierService.js";
+import { setPanierService , getPanier, getCoursByID } from "./service.js/panierService.js";
+
 
 
 
@@ -126,8 +127,56 @@ if (btnPage) {
 
 
 
+ async function afficherPanier() {
 
 
+    const panier = document.getElementById("panierCours")
+
+    console.log(panier)
+    
+
+    if (!panier) return ;
+
+
+
+    try {
+
+      const paniers =  await getPanier();
+
+
+         paniers.forEach(async (el)=>{
+
+
+       
+            const cours = await getCoursByID(el.coursid);
+            const tr = document.createElement("tr");
+
+            tr.innerHTML=`
+
+                        <td>${el.quantite}</td>
+                        <td><img>${cours.img}</td>
+                        <td>${cours.prix}</td>
+                        <td>${parseFloat(cours.prix) * el.quantite}$</td>
+
+            
+            `
+
+            panier.appendChild(tr);
+        })
+
+
+
+
+        
+    } catch (error) {
+        console.error("Erreur lors de l'affichage du panier :", error);
+    }
+        
+    
+    
+    
+}
+afficherPanier()
 
 
   
