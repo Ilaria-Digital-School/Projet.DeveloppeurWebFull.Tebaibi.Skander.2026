@@ -5,6 +5,7 @@ class connexion {
     constructor(email,mdp,nom,prenom,date,tel,ville,enfant,adulte,ado) {
         this.email = email;
         this.mdp = mdp ;
+        this.nom = nom ; 
         this.prenom = prenom ;
         this.date = date ;
         this.tel = tel ;
@@ -16,7 +17,22 @@ class connexion {
     }
 
 
+
+
 }
+
+
+
+const prenomRegex = /^[a-zA-Z\s-] {2,20} $/
+
+const nomRegex = /^[a-zA-Z\-s] {2,20}$/
+
+const mdpRegex = /^(?=.*[a-z0-9\-s])(?=.*\d)[a-z-A-Z0-9]{8,}$/
+
+const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/
+
+const telRegex = /^(\+33|0)[1-9]\d{8}$/
+
 
 
 
@@ -24,24 +40,69 @@ function ajouterInscription(){
     const formInscription = document.getElementById("inscription2");
     console.log(formInscription);
     if (!formInscription)return
-    
 
+
+
+   
 
 formInscription.addEventListener("submit", async function (event) {
 
     event.preventDefault()
 
     
-    let email = document.getElementById("email").value 
-    let mdp = document.getElementById("mdp").value 
-    let nom = document.getElementById("nom").value 
-    let prenom = document.getElementById("prenom").value 
+    let email = document.getElementById("email").value.trim() 
+    let mdp = document.getElementById("mdp").value
+    let nom = document.getElementById("nom").value.trim()
+    let prenom = document.getElementById("prenom").value.trim()
     let date = document.getElementById("date").value
     let tel = document.getElementById("tel").value
-    let ville = document.getElementById("ville").value
+    let ville = document.getElementById("ville").value.trim()
     let enfant = document.getElementById("cours1").value
     let adulte = document.getElementById("cours2").value
     let ado = document.getElementById("cours3").value
+
+
+
+
+       if (!emailRegex.test(email)){
+        alert("email invalide")
+        return ; 
+        
+    }
+       
+
+
+     if (!nomRegex.test(nom)){
+        alert("nom invalide")
+        
+    }else 
+        return ;
+
+
+     if (!prenomRegex.test(prenom)){
+        alert("prenom invalide")
+       
+    }else
+         return ; 
+
+
+
+     if (!mdpRegex.test(mdp)){
+        alert("password invalide")
+       
+    }else
+         return ; 
+
+
+    
+     if (!telRegex.test(tel)){
+        alert("numero de telephone invalide")
+      
+    }else 
+
+        return ;
+ 
+
 
 
   
@@ -103,8 +164,13 @@ function connexionUtilisateurs(){
 
 
 
-        let email = document.getElementById("email").value
+        let email = document.getElementById("email").value.trim()
         let mdp = document.getElementById("password").value
+
+
+        if(email === emailRegex){
+
+        }
 
 
         let utilisateurConnect = JSON.parse(localStorage.getItem("users")) || [];

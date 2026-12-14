@@ -1,4 +1,5 @@
 import { setContactAPI } from "./service.js/serviceContact.js";
+import { setContact } from "./service.js/serviceContact.js";
 
 class Contactes {
     constructor(prenom,nom,tel,email,demande,message) {
@@ -18,11 +19,11 @@ function setContact() {
 
     const formContact = document.getElementById("contact");
 
-    
-    if (!formContact) return 
+
+    if (!formContact) return
 
 
-    formContact.addEventListener("submit", async function(event){
+    formContact.addEventListener("submit", async function (event) {
         event.preventDefault();
 
 
@@ -35,52 +36,52 @@ function setContact() {
 
 
 
-    let contact = new Contactes(prenom,nom,tel,email,demande,message);
-
-   
-    
-
-    
-    
+        let contact = new Contactes(prenom, nom, tel, email, demande, message);
 
 
 
-   
-    // const contacts = JSON.parse(localStorage.getItem("contact")) || [] ;
-
-    // contacts.push(contact);
-
-    // localStorage.setItem("contact", JSON.stringify(contacts));
-    
 
 
 
-    try {
-
-        const ajoutContact = await setContactAPI(contact);
-
-        console.log(ajoutContact);
-        
-
-        formContact.reset();
-        alert("Votre demande sera traiter dans les meilleur delais")
 
 
 
-        
-    } catch (error) {
 
-        alert("echec de la demande");
-        
-        
-    }
+        // const contacts = JSON.parse(localStorage.getItem("contact")) || [] ;
 
-        
+        // contacts.push(contact);
+
+        // localStorage.setItem("contact", JSON.stringify(contacts));
+
+
+
+
+        try {
+
+            const ajoutContact = await setContact(contact);
+
+            console.log(ajoutContact);
+
+
+            formContact.reset();
+            alert("Votre demande sera traiter dans les meilleur delais")
+
+
+
+
+        } catch (error) {
+
+            alert("echec de la demande");
+
+
+        }
+
+
 
     });
 
 
-    
+
 
 
    

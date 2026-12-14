@@ -154,7 +154,7 @@ if (btnPage) {
             tr.innerHTML=`
 
                         <td>${el.quantite}</td>
-                        <td><img>${cours.img}</td>
+                        <td><img src="${cours.img}"></td>
                         <td>${cours.prix}</td>
                         <td>${parseFloat(cours.prix) * el.quantite}$</td>
 
