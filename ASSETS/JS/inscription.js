@@ -44,7 +44,7 @@ formInscription.addEventListener("submit", async function (event) {
     let ado = document.getElementById("cours3").value
 
 
-    console.log(email,mdp,nom,prenom,date,tel,ville,enfant,adulte,ado);
+  
 
 
 
