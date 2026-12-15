@@ -16,19 +16,19 @@
   "cours": [
     {
       "nom": "Cours de breakdanse",
-      "img": "ASSETS/IMAG/bboy imag 1.webp",
+      "img": "/ASSETS/IMAG/bboy imag 1.webp",
       "prix": "40$",
       "id": "lF7nqn_NzAA"
     },
     {
       "nom": "Cours de Powermoves",
-      "img": "ASSETS/IMAG/POWERMOVE.webp",
+      "img": "/ASSETS/IMAG/POWERMOVE.webp",
       "prix": "50$",
       "id": "lFAZZZZTTT"
     },
     {
       "nom": "Cours de Tricking",
-      "img": "ASSETS/IMAG/tricking2.webp",
+      "img": "/ASSETS/IMAG/tricking2.webp",
       "prix": "50$",
       "id": "lF6nhgg_jtr"
     }
@@ -43,6 +43,7 @@
       "message": "eeeee",
       "id": "ZPjDGUpm34Y"
     }
+   
   ],
   "panier": [
     {

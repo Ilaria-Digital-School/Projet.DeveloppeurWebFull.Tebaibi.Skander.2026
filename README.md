@@ -35,3 +35,22 @@ npm run dev
 Skander Tebaibi
  
 
+
+
+# Urban Dance School
+
+## Description
+An online urban dance school designed for people who want to learn breakdance.
+
+
+## using thecnologie
+- HTML
+- CSS
+- JavaScript
+- Bootstrap
+- JSON Server
+
+
+## principal function
+
+- An are displayed an presentation of proporing service about the diffrent lecon and a teacher  

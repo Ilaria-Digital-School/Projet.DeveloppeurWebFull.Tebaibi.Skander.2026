@@ -1,15 +1,16 @@
+
 const API_URL = "http://localhost:3001/contact";
 
 
 
-export async function setContact(contactObj) {
+export async function setContactAPI(contactObj) {
 
-    const API_URL = await fetch(API_URL,{
+    const reponse = await fetch(API_URL,{
 
         method: "POST",
 
 
-        Headers : {
+        headers : {
             "Content-Type" : "application/json"
 
         },
@@ -18,7 +19,7 @@ export async function setContact(contactObj) {
 
     })
 
-    if (!setContact) {
+    if (!reponse.ok) {
 
         throw new Error("ERROR");
         
@@ -28,6 +29,8 @@ export async function setContact(contactObj) {
     return await reponse.json()
 
 }
+
+
 
 
 async function getContact() {
@@ -47,7 +50,7 @@ async function getContact() {
 }
 
 
-getContact()
+
 
 
 
@@ -66,3 +69,5 @@ getContact()
 
     
 // }
+
+// setContactAPI()

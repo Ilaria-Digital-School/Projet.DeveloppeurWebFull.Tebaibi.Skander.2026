@@ -1,5 +1,5 @@
 import { setContactAPI } from "./service.js/serviceContact.js";
-import { setContact } from "./service.js/serviceContact.js";
+
 
 class Contactes {
     constructor(prenom,nom,tel,email,demande,message) {
@@ -58,7 +58,7 @@ function setContact() {
 
         try {
 
-            const ajoutContact = await setContact(contact);
+            const ajoutContact = await setContactAPI(contact);
 
             console.log(ajoutContact);
 
