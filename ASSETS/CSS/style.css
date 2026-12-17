@@ -41,13 +41,16 @@ p{
 
 
 
+.titre_style{
+    color: rgb(159, 101, 25);
 
+}
 
 
 
 .banner{
     height: 600px;
-    background-image: url(../IMAG/bboy\ image3.webp);
+    background-image: url(../IMAG/bboy-image3.webp);
     background-repeat: no-repeat;
     background-position: center;
     background-size: cover;
@@ -150,6 +153,9 @@ header a , footer a{
 
 h1{
     text-align: center;
+    text-shadow: 2px 1px black ;
+  
+
 }
 
 h2{
@@ -509,12 +515,12 @@ footer{
 
 
 form{
-     /* text-align: center;
+     text-align: center;
       padding: 20px ;
       width: 100%;
       margin: 20px auto;
       border: 2px solid rgb(189, 189, 189);
-      border-radius: 2px ; */
+      border-radius: 2px ;
 }
 
 
@@ -590,13 +596,54 @@ select{
     bottom: 10px;    
 }
 
-
+/* 
 .scroll-to-top {
-    margin: 10px;
-    padding: 10px;
+    background-color: antiquewhite;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid black;
     position: fixed;
-    bottom: 10px;
-    right: 10px;
+    bottom: 25px;
+    right: 25px;
+    width: 50px;
+    height: 50px;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+
+} */
+
+
+ .scroll-to-top {
+    background-color: antiquewhite;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid black;
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    width: 50px;
+    height: 50px;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+
+}
+
+
+
+.scroll-to-top :hover{
+    border: 1px solid black;
+    bottom: 25px;
+    right: 25px;
+    width: 50px;
+    height: 50px;
+    border-radius: 30px;
+    background-color: bisque;
+    transform: translateY(-4px);
+
     
 }
 
